@@ -2,6 +2,10 @@
 
 **A personalized, role-based election journey assistant for every citizen.**
 
+![VotePath AI in 20 seconds](docs/demo.webp)
+
+[Download the video with sound](https://github.com/Vaibhavs006/VotePath-AI/raw/main/docs/demo.mp4)
+
 ---
 
 ## 💡 The Pitch
