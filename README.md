@@ -35,19 +35,19 @@ VotePath AI centralizes the election lifecycle into a cohesive digital experienc
 
 ## 📂 Project Structure
 ```text
-web/src/
+src/
 ├── app/               # Next.js Routes (Journey, Polling Day, Scenarios, Myths)
 ├── components/        # Reusable UI components (Cards, Nav, Education notes)
 ├── content/           # Centralized election procedure & catalog data
 ├── lib/               # Core logic (AI Roadmap generator, Profile parsing, Types)
-└── public/            # Optimized static assets
+└── test/              # Test setup
 ```
 
 ## 🏃 How to Run Locally
 1. **Clone the repo**:
    ```bash
    git clone https://github.com/Vaibhavs006/VotePath-AI.git
-   cd VotePath-AI/web
+   cd VotePath-AI
    ```
 2. **Install dependencies**:
    ```bash
